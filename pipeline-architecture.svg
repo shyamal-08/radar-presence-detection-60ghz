@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="name description" font-family="Arial, Helvetica, sans-serif">
+  <title id="name">From a radar sweep to an occupancy event</title>
+  <desc id="description">Three illustrative plots. Frequency rises in repeated sweeps. The range profile has a strong return in the selected zone. The detector changes from clear to occupied and later returns to clear.</desc>
+  <defs>
+    <linearGradient id="echo" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#55e4d3" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#55e4d3" stop-opacity="0"/>
+    </linearGradient>
+    <g id="axes" fill="none">
+      <path d="M0 128H286 M0 166H286 M0 204H286" stroke="#284257" stroke-dasharray="4 5"/>
+      <path d="M0 104V234H286" stroke="#7390a5" stroke-width="1.5"/>
+    </g>
+    <g id="arrow" fill="none" stroke="#79a2b9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-20 0H19 M11 -8L19 0L11 8"/>
+    </g>
+  </defs>
+
+  <rect width="1120" height="360" rx="14" fill="#0b1c2b"/>
+  <path d="M380 82V285 M740 82V285" stroke="#294356" stroke-width="1.5"/>
+  <use href="#arrow" x="380" y="46"/>
+  <use href="#arrow" x="740" y="46"/>
+
+  <g transform="translate(55 0)">
+    <text y="54" font-size="25" fill="#f3f8fd" font-weight="bold"><tspan fill="#57e0cf">01</tspan><tspan dx="13">Transmit chirps</tspan></text>
+    <text y="90" fill="#b5cada" font-size="18">Frequency</text>
+    <use href="#axes"/>
+    <path d="M66 116V221 M137 116V221 M208 116V221" fill="none" stroke="#6997aa" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M5 221L66 116 M76 221L137 116 M147 221L208 116 M218 221L279 116" fill="none" stroke="#57e0cf" stroke-width="4" stroke-linecap="round"/>
+    <text x="286" y="261" font-size="18" text-anchor="end" fill="#b5cada">Time</text>
+  </g>
+
+  <g transform="translate(415 0)">
+    <text y="54" font-size="25" fill="#f3f8fd" font-weight="bold"><tspan fill="#57e0cf">02</tspan><tspan dx="13">Estimate range</tspan></text>
+    <text y="90" fill="#b5cada" font-size="18">Echo strength</text>
+    <use href="#axes"/>
+    <rect x="102" y="104" width="125" height="129" fill="#57e0cf" fill-opacity=".09"/>
+    <path d="M102 104V233 M227 104V233" stroke="#57e0cf" stroke-opacity=".72" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M3 221L10 218L18 222L29 213L36 218L43 207L53 154L65 213L74 220L81 217L91 223L102 216 M227 218L235 213L243 221L257 219L266 212L273 218L284 216" stroke="#809eb5" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+    <path d="M102 216L110 219L115 211L121 220L130 214L135 206L141 211L148 196L153 175L161 117L169 179L175 202L180 212L187 208L192 218L202 222L211 214L220 220L227 218" stroke="#57e0cf" stroke-width="3" stroke-linejoin="round" fill="url(#echo)"/>
+    <circle cx="161" cy="117" r="6" fill="#57e0cf" stroke="#0b1c2b" stroke-width="2"/>
+    <path d="M102 242V248H227V242" stroke="#57e0cf" stroke-width="1.5" fill="none"/>
+    <text x="164" y="270" font-size="17" text-anchor="middle" fill="#73e8da">Selected zone</text>
+    <text x="286" y="261" font-size="18" text-anchor="end" fill="#b5cada">Range</text>
+  </g>
+
+  <g transform="translate(775 0)">
+    <text y="54" font-size="25" fill="#f3f8fd" font-weight="bold"><tspan fill="#57e0cf">03</tspan><tspan dx="13">Confirm presence</tspan></text>
+    <text y="90" fill="#b5cada" font-size="18">Zone state</text>
+    <use href="#axes"/>
+    <rect x="70" y="128" width="147" height="93" fill="#57e0cf" fill-opacity=".09"/>
+    <path d="M3 221H70V128H217V221H284" fill="none" stroke="#57e0cf" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#57e0cf" stroke="#0b1c2b" stroke-width="2">
+      <circle cx="70" cy="128" r="6"/><circle cx="217" cy="221" r="6"/>
+    </g>
+    <g text-anchor="middle" font-size="18">
+      <text x="144" y="161" fill="#85f5e5" font-weight="bold">Occupied</text>
+      <text x="35" y="200" fill="#d2dfeb">Clear</text>
+      <text x="252" y="200" fill="#d2dfeb">Clear</text>
+    </g>
+    <text x="286" y="261" font-size="18" text-anchor="end" fill="#b5cada">Time</text>
+  </g>
+  <path d="M55 295H1061" stroke="#294356" stroke-width="1.5"/>
+  <text x="55" y="333" fill="#a9c1d3" font-size="18">Illustrative signals</text>
+  <text x="1061" y="333" text-anchor="end" fill="#a9c1d3" font-size="18">60 GHz FMCW radar</text>
+</svg>
